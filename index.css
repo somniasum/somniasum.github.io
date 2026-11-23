@@ -24,7 +24,7 @@
 
 /* Light and dark color scheme */
 :root {
-    color-scheme: light dark;
+    color-scheme: dark;
 
     --clr-bg: #000;
     --clr-text: #fff;
@@ -43,15 +43,6 @@
     --max-width: 52rem;
 }
 
-@media (prefers-color-scheme: light) {
-    :root {
-        --clr-bg: #fff;
-        --clr-text: #000;
-        --clr-text-dim: rgba(0, 0, 0, 0.75);
-        --clr-text-muted: rgba(0, 0, 0, 0.5);
-        --clr-overlay: rgba(255, 255, 255, 0.85);
-    }
-}
 
 @media (prefers-contrast: high) {
     :root {
