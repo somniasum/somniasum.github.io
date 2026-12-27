@@ -24,7 +24,6 @@
     --bg: #000;
     --fg: #fff;
     --fg-dim: rgba(255, 255, 255, 0.75);
-    --fg-muted: rgba(255, 255, 255, 0.4);
     --accent: #780606;
 }
 
@@ -105,7 +104,7 @@ small {
     font-weight: 500;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--fg-muted);
+    color: var(--fg);
 }
 
 ::selection {
